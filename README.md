@@ -7,7 +7,7 @@
 
 ## ССЫЛКИ!
 - [Сайт](https://potato-hton.github.io/Super_Gacha_Game_Catalogg/)
-- [Фигма]()
+- [Фигма](https://www.figma.com/design/dIR1CRlo98IyFGlb4PNsyt/%D1%88%D1%82%D1%83%D1%87%D1%8C%D0%BA%D0%B0?node-id=54-780&t=WIJSndK5Fcg74AGk-1)
 
 ## СТРАНИЦЫ!
 | **СТРАНИЦА** | **HTML-ФАЙЛ** | **ТЕХНОЛОГИЯ** |

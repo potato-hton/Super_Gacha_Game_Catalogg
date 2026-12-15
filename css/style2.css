@@ -368,3 +368,7 @@ footer p{
     color: #F3E9DE;
     margin: 30px;
 }
+
+html {
+  zoom: 0.8;
+}

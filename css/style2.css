@@ -1,0 +1,370 @@
+@font-face {
+	font-family: 'GravitasOne';
+	src: url('../fonts/GravitasOne.ttf') format('truetype');
+}
+
+p{
+	font-size: 24px;
+	font-family: Arial;
+}
+
+a{
+	font-size: 24px;
+	font-family: Arial;
+}
+
+button{
+	font-size: 24px;
+	font-family: Arial;
+}
+
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+main{
+	margin-left: 25%;
+}
+
+body{
+	background-color: #36344B;
+	background-image: url('../images/background.png');
+	background-repeat: repeat; 
+	background-blend-mode: soft-light; 
+}
+
+header{
+	position: fixed;
+	top: 0;
+	left: 0;
+	bottom: 0;
+	width: 25%;
+	background-color: #28263C;
+	color: #6D5A97;
+	padding: 20px;
+	padding-top: 64px;
+	padding-left: 0px;
+	padding-bottom: 64px;
+	display: grid;
+	grid-template-columns: auto minmax(100px, 230px);
+}
+
+nav{
+	grid-column-start: 2;
+	grid-column-end: 3;
+	border-left: 2px solid #6D5A97;
+}
+
+nav a{
+	color: #6D5A97;
+	text-decoration: none;
+	padding-left: 20px;
+	padding-top: 4px;
+	padding-bottom: 4px;
+}
+
+nav a:hover{
+	color: #9781C7;
+	text-decoration: none;
+}
+
+nav a:active{
+	color: #483A68;
+	text-decoration: none;
+}
+
+nav p{
+	background-color: #6D5A97;
+	border-top-right-radius: 100px;
+	border-bottom-right-radius: 100px;
+	color: #28263C;
+	padding-left: 20px;
+	padding-top: 2px;
+	padding-bottom: 2px;
+	margin-top: 2px;
+	margin-bottom: 2px;
+}
+
+nav img{
+	padding-left: 20px;
+	margin-bottom: 136px;
+	width: 100%
+}
+
+.quizz{
+	padding: 48px;
+	padding-left: 20px;
+	background-color: #6D5A97;
+	border-top-right-radius: 500px;
+	border-bottom-right-radius: 500px;
+	margin-top: 64px;
+	max-width: 1150px;
+	border: none;
+	text-align: left;
+}
+
+.quizz h2{
+	font-weight: normal;
+	font-family: 'GravitasOne';
+	font-size: 64px;
+	color: #F3E9DE;
+}
+
+.quizz p{
+	margin-top: 8px;
+	color: #28263C;
+}
+
+.quizz:active{
+	background-color: #9781C7;
+}
+
+.line {
+    border: none;            
+    height: 2px;              
+    max-width: 1130px;               
+    background-color: #6D5A97;
+    margin-top: 64px;
+	margin-left: 20px;
+}
+
+.line2 {
+	border: none;
+	background-color: #28263C;
+	width: 2px;
+	height: 1000px;
+	position: absolute;
+	top: 736px;
+	right: 260px;
+}
+
+
+.cartochka{
+	margin-top: 64px;
+	position: relative;
+	display: grid;
+	width: 325px;
+	gap: 8px;
+}
+
+.cartochka img{
+	margin-top: 24px;
+	width: 325px;
+	height: 500px;
+	border-top-right-radius: 500px;
+	border-top-left-radius: 500px;
+	width: 325px;
+	height: 435px;
+	border: 2px solid;
+	border-color: #483A68;
+}
+
+.cartochka h3{
+	text-align: right;
+	position: absolute;
+	font-weight: normal;
+	font-family: 'GravitasOne';
+	font-size: 40px;
+	color: #F3E9DE;
+	-webkit-text-stroke: 4px #483A68;
+	paint-order: stroke fill;
+}
+
+.cartochka a{
+	text-decoration: none;
+	color: #F3E9DE;
+}
+
+.cartochka a:hover{
+	color: #FFF7EE;
+	text-decoration: underline;
+}
+
+.cartochka a:active{
+	color: #E3DCD5;
+	text-decoration: none;
+}
+
+.section-withouteverything{
+	display: grid;
+	grid-template-columns: repeat(auto-fill, 350px);
+	gap: 5px;
+	margin-left: 115px;
+}
+
+.section-withouteverything h1{
+	color: #28263C;
+	position: absolute;
+	font-weight: normal;
+	font-family: 'GravitasOne';
+	font-size: 48px;
+	left: 20px;
+	margin-left: 25%;
+	margin-top: 24px;
+}
+
+.section-withouteverything h2{
+	color: transparent;
+	position: absolute;
+	font-weight: normal;
+	font-family: 'GravitasOne';
+	font-size: 48px;
+	left: 20px;
+	-webkit-text-stroke: 2px #28263C;
+	margin-top: 88px;
+	margin-left: 25%;
+}
+
+.section-withouteverything p{
+	position: absolute;
+	text-align: justify;
+	right: 280px;
+	max-width: 555px;
+	color: #28263C;
+	top: 1100px;
+}
+
+footer{
+	margin-bottom: 48px;
+	margin-left: 20px;
+	display: grid;
+	grid-template-columns: auto auto;
+	max-width: 1130px;
+}
+
+footer p{
+	color: #F3E9DE;
+}
+
+.section-left{
+	padding: 48px;
+	background-color: #28263C;
+	border-top-left-radius: 500px;
+	border-bottom-left-radius: 500px;
+	margin-top: -32px;
+	margin-left: 20px;
+}
+
+.na-pozhmakat{
+	margin-left: 67px;
+	max-width: 1015px;
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(100px, 235px));
+	gap: 20px;
+}
+
+.na-pozhmakat button{
+	border-radius: 500px;
+	padding-top: 16px;
+	padding-bottom: 16px;
+	padding-right: 64px;
+	padding-left: 64px;
+	background-color: #6D5A97;
+	color: #F3E9DE;
+	text-align: center;
+	border: none;
+}
+
+.na-pozhmakat button:active{
+	border-radius: 500px;
+	padding-top: 16px;
+	padding-bottom: 16px;
+	padding-right: 64px;
+	padding-left: 64px;
+	background-color: #9781C7;
+	color: #FFF7EE;
+	text-align: center;
+}
+
+.section-left-button-button{
+	padding: 32px;
+	padding-left: 150px;
+	background-color: #28263C;
+	color: #F3E9DE;
+	border-top-left-radius: 500px;
+	border-bottom-left-radius: 500px;
+	margin-top: 64px;
+	margin-left: 20px;
+	margin-right: 0;
+	margin-bottom: 88px;
+	border: none;
+	width: calc(100% - 20px);
+	position: relative;
+}
+
+.section-left-button{
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(100px, 235px));
+}
+
+.section-left-button-button:hover{
+	background-color: #6D5A97;
+	color: #28263C;
+	border: none;
+}
+
+.section-left-button-button:active{
+	background-color: #28263C;
+	color: #473F6B;
+	border: none;
+}
+
+.section-left-button img{
+	transform: rotate(90deg);
+	width: 130px;
+	height: auto;
+}
+
+.section-left-button-button:hover img{
+	filter: saturate(3000%) hue-rotate(194deg) brightness(0.22);
+}
+
+.section-left-button-button:active img{
+	filter: saturate(5000%) hue-rotate(205deg) brightness(0.4);
+}
+
+.section-left-button h2{
+	font-weight: normal;
+	font-family: 'GravitasOne';
+	font-size: 64px;
+	text-align: center;
+	margin-left: -120px;
+}
+
+.section-left-button-button h4{
+	position: absolute;
+	right: 280px;
+	bottom: -72px;
+	font-weight: normal;
+	font-family: 'GravitasOne';
+	font-size: 40px;
+	color: #473F6B;
+	max-width: 460px;
+	text-align: right;
+}
+
+.cartochka.is-hidden {
+    display: none;
+}
+
+.section-left-button-button {
+    cursor: pointer;
+    text-align: left;
+    font: inherit;
+}
+
+.section-left-button-button.is-expanded img {
+    transform: rotate(-90deg);
+}
+
+.na-pozhmakat button.active {
+    background-color: #9781C7;
+    color: #FFF7EE;
+}
+
+#noResults {
+    color: #F3E9DE;
+    margin: 30px;
+}
